@@ -1,10 +1,10 @@
 [dumpfile] "spi_master.vcd"
 [timestart] 108220000
-[size] 1700 620
+[size] 1250 620
 [sst_expanded] 0
 [sst_width] 1
 [signals_width] 230
-*-17.850000 109630000
+*-18.400000 109630000
 @200
 -User side
 @28
